@@ -1,74 +1,36 @@
-# Hi, I'm Joaquin Rao 👋
+# Joaquín Rao
 
-I'm a **Data Science student** based in Buenos Aires, Argentina, currently focused on building real-world projects that turn raw data into useful decisions. I'm at an early stage of my career, but I move fast, I build things, and I take every project seriously.
+**Analista de datos y desarrollador** · San Isidro, Buenos Aires, Argentina
 
-I believe that knowing how to work with AI tools is a key skill for this era — so I use them as part of my workflow, not as a shortcut.
+Estudio la Licenciatura en Ciencia de Datos (Universidad Siglo 21) y trabajo con datos reales todos los días en RAOVET, una distribuidora de insumos veterinarios. Ahí empecé limpiando planillas y terminé construyendo el CRM que hoy usa la empresa. Desde 2026 también llevo [SORU](https://soru.com.ar), mi estudio de software a medida para pymes.
 
----
+Me gusta agarrar un problema del negocio, entender de dónde salen los datos y llevarlo hasta algo que la gente use.
 
-Soy estudiante de **Ciencia de Datos** en Buenos Aires, Argentina. Me enfoco en construir proyectos reales que conviertan datos en decisiones concretas. Estoy comenzando mi carrera profesional, pero avanzo rápido, construyo cosas reales y me tomo cada proyecto en serio.
-
-Creo que saber trabajar con herramientas de IA es una habilidad clave para esta época — las uso como parte de mi flujo de trabajo, no como atajo.
+> *EN — Data analyst and developer from Buenos Aires. Data Science student (Universidad Siglo 21). I build data pipelines, dashboards and full-stack apps that people actually use: a production CRM for a veterinary distributor, a light-pollution forecast from satellite data, and custom software for small businesses. Open to junior data roles (hybrid or remote).*
 
 ---
 
-## 🛠️ Tech Stack
+## Proyectos públicos
 
-**Data & Analytics**
+| Proyecto | Qué es | Stack |
+|---|---|---|
+| [**StarMap BA**](https://github.com/jota1221-coder/starmap-ba) · [en vivo](https://starmapba.com.ar) | Mapa de cielos oscuros de la Prov. de Buenos Aires: clima, contaminación lumínica (NASA VIIRS) y fase lunar en un puntaje por noche. Incluye validación y pronóstico de la contaminación lumínica a 2035 en notebooks. | Next.js · Prisma · PostgreSQL · Python (rasterio, geopandas) · Leaflet |
+| [**Arg-Security-Predictor**](https://github.com/jota1221-coder/Arg-Security-Predictor) · [demo](https://jota1221-coder.github.io/Arg-Security-Predictor/) | Análisis y modelado de patrones delictivos en CABA sobre 576.000 incidentes (2022–2025). Todo modelo se publica comparado contra un baseline. Coautoría con [Nahuel](https://github.com/Nahuelito22/Arg-Security-Predictor). | Python · pandas · scikit-learn · Chart.js |
+| [**people-flow-cv**](https://github.com/jota1221-coder/computer-vision) | Conteo de personas y análisis de flujo desde video o cámara IP: detección, seguimiento y eventos listos para BI. | Python · YOLO11 · ByteTrack · SQLite |
+| [**muestras-datos**](https://github.com/jota1221-coder/muestras-datos) · [en vivo](https://muestras-datos.vercel.app) | "Tu planilla, ordenada sola": limpieza de planillas que mide las reglas en vez de inventarlas (identificadores, duplicados, valores vacíos). | Next.js · TypeScript · Vitest |
 
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white)
-![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat&logo=postgresql&logoColor=white)
-![Pandas](https://img.shields.io/badge/Pandas-150458?style=flat&logo=pandas&logoColor=white)
-![Power BI](https://img.shields.io/badge/Power_BI-F2C811?style=flat&logo=powerbi&logoColor=black)
-![Excel](https://img.shields.io/badge/Excel-217346?style=flat&logo=microsoftexcel&logoColor=white)
-![Power Query](https://img.shields.io/badge/Power_Query-217346?style=flat&logo=microsoft&logoColor=white)
+## Trabajo real (código privado)
 
-**Web Development**
+- **CRM de RAOVET** — lo diseñé y lo construí para la distribuidora: más de 400 clientes, rutas de reparto con tráfico real y reglas de normalización y deduplicación de la base, con tests automáticos y CI. [Caso de estudio →](https://joaquinrao.com.ar/crm-raovet.html)
+- **Sistema de fichas odontológicas para un consultorio veterinario** — en producción para un cliente: odontogramas por especie, cuentas con permisos, registro de cambios y copias diarias automáticas. Next.js + Cloudflare D1.
+- **Tienda web de RAOVET** ([raovet.com.ar](https://raovet.com.ar)) — terminé y mantengo el sitio: catálogo, buscador y filtros por marca, analítica.
 
-![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat&logo=nextdotjs&logoColor=white)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat&logo=typescript&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat&logo=postgresql&logoColor=white)
-![Prisma](https://img.shields.io/badge/Prisma-2D3748?style=flat&logo=prisma&logoColor=white)
-![Tailwind](https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=flat&logo=tailwindcss&logoColor=white)
+## Herramientas
 
-**AI Tools**
+**Datos:** Python (pandas, scikit-learn) · SQL · Power BI · Excel / Power Query · Jupyter
+**Desarrollo:** TypeScript · Next.js · Prisma · PostgreSQL · Tailwind · Cloudflare (Pages, D1) · Vercel
+**Prácticas:** Git · GitHub Actions (CI) · tests con Vitest
 
-![Claude](https://img.shields.io/badge/Claude-D97757?style=flat&logo=anthropic&logoColor=white)
-![Gemini](https://img.shields.io/badge/Gemini-4285F4?style=flat&logo=google&logoColor=white)
+## Contacto
 
----
-
-## 🌟 Featured Projects
-
-### 🌌 [StarMap BA — Dark Sky Map for Buenos Aires Province](https://github.com/jota1221-coder/starmap-ba)
-Web app for amateur astronomers: finds the best stargazing spots in Buenos Aires Province combining real light pollution data (NASA VIIRS satellite), live weather forecasting, moon phase calculation, and a scoring model that tells you whether tonight is a good night to observe — and why.
-
-**What makes it interesting:** the scoring engine is a pure function with 23 tests, the astronomy calculations run locally (no external API), and the light pollution data was processed from raw satellite imagery.
-
-**Stack:** Next.js 16 · TypeScript · Prisma · PostgreSQL (Neon) · Leaflet · astronomy-engine · Open-Meteo
-
----
-
-### 🏨 [Ruta Hotel — Online Booking System](https://github.com/jota1221-coder/Hotel-transitorio)
-Full-stack web app with real-time availability check, admin panel with auth, rate limiting and antispam honeypot.
-
-**Stack:** Next.js 14 · TypeScript · Prisma · Tailwind · Zod
-
----
-
-## 🚀 What I'm working on
-
-- 🌌 Deploying **StarMap BA** — adding user reviews, photos, and community-submitted spots
-- 📊 Building a **data dashboard** with real business metrics
-- 📚 Expanding into machine learning and predictive modeling
-
----
-
-## 📫 Get in touch
-
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat&logo=linkedin&logoColor=white)](https://linkedin.com/in/joaquinrao)
-[![Email](https://img.shields.io/badge/Email-EA4335?style=flat&logo=gmail&logoColor=white)](mailto:tu@email.com)
-
----
-
-*Currently open to junior data analyst opportunities and freelance projects.*
+[joaquinrao.com.ar](https://www.joaquinrao.com.ar) · [LinkedIn](https://www.linkedin.com/in/joaquin-rao) · [joaquinrao@gmail.com](mailto:joaquinrao@gmail.com) · [soru.com.ar](https://soru.com.ar)
